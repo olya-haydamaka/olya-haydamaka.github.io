@@ -38,6 +38,7 @@ h1 em{font-style:italic;color:var(--terra)}
 .lede{margin:0;max-width:560px;font:400 20px/1.5 "Cormorant Garamond",Georgia,serif;color:var(--dark);text-wrap:pretty}
 h2{margin:0 0 18px;font:500 11px/1 "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--taupe)}
 .tool{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tool+.tool{border-top:0}
 .tool h3{margin:0;font:500 30px/1.1 "Cormorant Garamond",serif;color:var(--ink)}
 .tool p{margin:0;grid-column:1/-1;max-width:580px;text-wrap:pretty}
 .tool .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--taupe)}
@@ -70,6 +71,12 @@ footer .sp{flex:1}
 <p data-t="t1d">Place paintings on postcard fronts and backs, check bleed, trim and resolution, and export print-ready 300 dpi TIFF files for the print studio.</p>
 <div class="meta"><span>TypeScript</span><span>MIT</span><span data-t="browser">Runs in the browser</span></div>
 </article>
+<article class="tool">
+<h3 data-t="t2">Postcard boxes</h3>
+<div class="links"><a class="btn pri" href="https://postcard-boxes.haydamaka.com/" data-t="open">Open tool</a><a class="btn" href="https://github.com/olya-haydamaka/postcard-boxes" data-t="source">Source</a></div>
+<p data-t="t2d">Plan sets of 3D-printed boxes for postcards and envelopes that lock together on every side: fill a drawer, check the set in 3D, and export STL files with a print list.</p>
+<div class="meta"><span>TypeScript</span><span>MIT</span><span data-t="browser">Runs in the browser</span></div>
+</article>
 <p class="soon" data-t="soon">More tools will be added here as they are made.</p>
 </section>
 <section>
@@ -81,11 +88,11 @@ footer .sp{flex:1}
 </ul>
 </section>
 <footer>
-<a href="https://haydamaka.com">haydamaka.com</a><a href="https://github.com/olya-haydamaka">GitHub</a><span class="sp"></span><span data-t="issues" data-html>Ideas or bugs? <a href="https://github.com/olya-haydamaka/postcard-fronts/issues">Open an issue</a></span>
+<a href="https://haydamaka.com">haydamaka.com</a><a href="https://github.com/olya-haydamaka">GitHub</a><span class="sp"></span><span data-t="issues" data-html>Ideas or bugs? Open an issue: <a href="https://github.com/olya-haydamaka/postcard-fronts/issues">Postcard fronts</a>, <a href="https://github.com/olya-haydamaka/postcard-boxes/issues">Postcard boxes</a></span>
 </footer>
 </div>
 <script>
-const L={en:{},uk:{name:'Оля Гайдамака',h1:'Відкриті інструменти <em>для митців</em>',lede:'Невеликі безкоштовні інструменти для практичного боку мистецтва: від підготовки принтів до передачі робіт у друкарню. Вони працюють у браузері, не потребують акаунта й ніколи не завантажують ваші роботи.',tools:'Інструменти',t1:'Листівки',open:'Відкрити',source:'Код',t1d:'Розміщуйте картини на лицьовому боці й звороті листівок, перевіряйте виліт, обріз і роздільність та експортуйте готові до друку TIFF 300 dpi для друкарні.',browser:'Працює в браузері',soon:'Нові інструменти з’являтимуться тут.',how:'Принципи',p1:'Безкоштовно',p1d:'Ліцензія MIT. Використовуйте для особистої чи комерційної роботи.',p2:'Приватно',p2d:'Файли лишаються на вашому комп’ютері. Нічого не надсилається, а збережене лишається у вашому браузері.',p3:'Просто',p3d:'Одне завдання — один інструмент, без реєстрації, працює в будь-якому браузері на комп’ютері.',issues:'Ідеї чи помилки? <a href="https://github.com/olya-haydamaka/postcard-fronts/issues">Створіть issue</a>'}};
+const L={en:{},uk:{name:'Оля Гайдамака',h1:'Відкриті інструменти <em>для митців</em>',lede:'Невеликі безкоштовні інструменти для практичного боку мистецтва: від підготовки принтів до передачі робіт у друкарню. Вони працюють у браузері, не потребують акаунта й ніколи не завантажують ваші роботи.',tools:'Інструменти',t1:'Листівки',open:'Відкрити',source:'Код',t1d:'Розміщуйте картини на лицьовому боці й звороті листівок, перевіряйте виліт, обріз і роздільність та експортуйте готові до друку TIFF 300 dpi для друкарні.',t2:'Коробки для листівок',t2d:'Плануйте набори коробок для листівок і конвертів, що з’єднуються між собою з усіх боків: заповнюйте шухляду, перевіряйте набір у 3D та експортуйте файли STL для 3D-друку зі списком друку.',browser:'Працює в браузері',soon:'Нові інструменти з’являтимуться тут.',how:'Принципи',p1:'Безкоштовно',p1d:'Ліцензія MIT. Використовуйте для особистої чи комерційної роботи.',p2:'Приватно',p2d:'Файли лишаються на вашому комп’ютері. Нічого не надсилається, а збережене лишається у вашому браузері.',p3:'Просто',p3d:'Одне завдання — один інструмент, без реєстрації, працює в будь-якому браузері на комп’ютері.',issues:'Ідеї чи помилки? Створіть issue: <a href="https://github.com/olya-haydamaka/postcard-fronts/issues">Листівки</a>, <a href="https://github.com/olya-haydamaka/postcard-boxes/issues">Коробки для листівок</a>'}};
 document.querySelectorAll('[data-t]').forEach(e=>L.en[e.dataset.t]=e.innerHTML);
 function set(l){document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>{const v=L[l][e.dataset.t]??L.en[e.dataset.t];e.innerHTML=v});document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('oh-lang',l)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.l));
